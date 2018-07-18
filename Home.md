@@ -6,7 +6,7 @@ Password Expiry Tray (PET) is a small-footprint utility that runs, out of the wa
 ![PET desktop notification](https://github.com/tomgehrke/PasswordExpiryTray_2/blob/master/Images/PET%20Capture%201B.PNG?raw=true)
 
 ## History
-While there is [some debate over whether frequently changes passwords really improve security](http://www.cerias.purdue.edu/site/blog/post/password-change-myths/), the reality is that most companies rely on this practice. This can be challenging for users in a number of ways. PET was designed to ease that challenge by ensuring that the user was made aware of the imminent expiration so they could prepare themselves appropriately.
+While there is [some debate over whether frequently changes passwords really improve security](http://www.cerias.purdue.edu/site/blog/post/password-change-myths/), the reality is that most companies rely on this practice. This can be challenging for users in a number of ways. PET was designed to ease at least one of those challenges by ensuring that the user is made aware of the imminent expiration so they can prepare themselves accordingly.
 
 ## Goals
 If Patrick Swayze in the movie _Roadhouse_ taught us anything, it is to be nice until it's time to not be nice. The same principle was applied to this utility. It just sits in the system tray quietly waiting for the appropriate time to get the user's attention.
