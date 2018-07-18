@@ -1,5 +1,9 @@
 # Installation
-The setup process is fairly straightforward as there is very little to configure as part of the installation. Running the installer will present you with the setup wizard.
+The setup process is fairly straightforward as there is very little to configure as part of the installation.
+
+First, download and run the installer.
+
+[Password Expiry Tray Setup](http://tomgehrke.com/petsetup)
 
 ![Installer](https://github.com/tomgehrke/PasswordExpiryTray_2/blob/master/Images/PET%20Setup%201.PNG?raw=true)
 
