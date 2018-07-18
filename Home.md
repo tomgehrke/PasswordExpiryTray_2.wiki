@@ -16,5 +16,3 @@ So when is the right time to get their attention? The utility allows for that to
 # Documentation
 
 * [Installation](Installation)
-* Configuration
-* [[Screenshots]]
