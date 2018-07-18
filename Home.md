@@ -1,6 +1,10 @@
 # Introduction
 Password Expiry Tray (PET) is a small-footprint utility that runs, out of the way, in your system tray. Periodically, it will check the current status of your password and alert you when your password is about to expire in order to give the user an opportunity to plan the best time for them to do that.
 
+![PET system tray notification](https://github.com/tomgehrke/PasswordExpiryTray_2/blob/master/Images/PET%20Capture%202.PNG?raw=true)
+
+![PET desktop notification](https://github.com/tomgehrke/PasswordExpiryTray_2/blob/master/Images/PET%20Capture%201B.PNG?raw=true)
+
 ## History
 While there is [some debate over whether frequently changes passwords really improve security](http://www.cerias.purdue.edu/site/blog/post/password-change-myths/), the reality is that most companies rely on this practice. This can be challenging for users in a number of ways. PET was designed to ease that challenge by ensuring that the user was made aware of the imminent expiration so they could prepare themselves appropriately.
 
